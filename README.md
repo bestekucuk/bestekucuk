@@ -28,7 +28,7 @@
 </p>
 
 <p align="center">
-  <img width="156" src="profile/mochi.gif" alt="Mochi, my animated kitten who grows with my public GitHub commits">
+  <img width="320" src="profile/mochi.gif" alt="Mochi runs to her desk and writes code">
 </p>
 
 <!-- YOUTUBE:START -->

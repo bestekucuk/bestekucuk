@@ -92,7 +92,115 @@ levels=(0,5,25,100,500)
 def stage(count):
  return sum(count>=v for v in levels)-1
 
+from PIL import Image,ImageDraw
+import math as m, random
+p='#271e44';w='#fff6e7';s='#ecbbbf';pink='#ff80af';gold='#ffce81'
+def studio(n,crowned):
+ im=Image.new('RGB',(320,136),'#514577');d=ImageDraw.Draw(im)
+ def b(x,y,a,h,c,o=None):d.rectangle((x,y,x+a-1,y+h-1),c,o)
+ def e(x,y,a,h,c,o=None):d.ellipse((x-a,y-h,x+a,y+h),c,o)
+ def l(x,y,u,v,c,t=1):d.line((x,y,u,v),c,t)
+ def star(x,y,r,c):
+  b(x-r,y,r*2+1,1,c);b(x,y-r,1,2*r+1,c)
+ rng=random.Random(7)
+ for i in range(17):b(i*20,0,1,100,'#584b7d')
+ b(0,93,320,43,'#302747');b(0,94,320,4,'#79628e')
+ for i in range(4):
+  b(0,100+i*10,320,9,'#49395d')
+  for j in range(5):b(j*80-i%2*40,100+i*10,1,9,'#352949')
+ b(16,9,95,68,'#ab8ab1',p);b(19,12,89,62,p)
+ for j,c in enumerate(['#252452','#333470','#474387','#6d549c','#a3649f','#e48ca5']): b(21,14+j*9,85,10,c)
+ for i in range(30):
+  a=rng.randint(22,104);z=rng.randint(15,48)
+  star(a,z,1 if (n+i*3)%48<7 else 0,w)
+ e(84,30,10,10,gold);e(88,27,9,9,'#35356e')
+ for i in range(14):
+  x=21+i*6;h=rng.randint(5,23);b(x,72-h,7,h,'#292750')
+  for j in range(3,h,5):b(x+2,72-j,2,2,rng.choice([gold,'#70649c']))
+ b(60,12,4,60,p);b(20,45,87,3,p);b(12,74,104,5,'#ae83a5',p)
+ for x,y in [(13,8),(111,8)]:
+  for j in range(5):b(x+j*2-4,y,2,62-j*3,'#836594' if j%2 else '#a07aa8')
+ b(128,41,62,4,'#ce92a6',p)
+ for i,c in enumerate([pink,gold,'#a09af2','#76baba']):
+  h=[14,17,13,15][i];b(133+i*5,41-h,5,h,c,p);b(134+i*5,43-h,3,1,w)
+ def plant(x,y):
+  for i in range(-2,3):
+   l(x,y,x+i*4,y-10+abs(i)*2,p,2);e(x+i*4,y-12+abs(i)*2,3,5,'#69b5aa' if i%2 else '#43929a',p)
+  b(x-6,y-2,13,10,'#efa895',p);b(x-7,y-3,15,4,'#ffc2a6',p)
+ plant(174,33);plant(32,96)
+ for i in range(31):
+  x=198+i*4;y=int(7+9*m.sin(i*m.pi/30));b(x,y,5,1,p)
+  if i%5==0:e(x,y+3,2,3,gold,p)
+ e(187,116,108,14,'#251e40');e(187,115,106,13,'#806098');e(187,115,99,11,'#bb83ad');e(187,115,96,10,'#916ba0')
+ for x in [193,291]:
+  b(x,85,7,31,p);b(x+2,86,3,28,'#94658b')
+ b(184,80,122,9,'#a76d8c',p);b(185,81,120,3,'#ffbfaf')
+ b(247,69,7,10,'#b19abf',p);b(236,77,29,3,'#e1b1c3',p)
+ b(213,28,75,45,'#e7bace',p);b(216,31,69,38,'#181e3b',p);b(217,32,67,5,'#3d3a63')
+ for i,c in enumerate([pink,gold,'#83e4c6']):b(219+i*4,33,2,2,c)
+ b(218,38,7,30,'#27284b')
+ for j in range(7):b(220,40+j*4,3,1,'#82799c')
+ for j in range(7):
+  pos=228+[0,4,8,4,8,4,0][j]
+  for i,c in enumerate(['#fc88b2','#8eddf3','#ffcf82']):
+   a=rng.randint(5,14)
+   if 35+j*6+i*2<=n<109+j:b(pos,40+j*4,a,2,c)
+   pos+=a+2
+ if n%12<7 and n<109:b(228,40+min(6,max(0,(n-35)//6))*4,1,3,w)
+ b(181,76,54,4,p);b(182,76,51,2,'#ffbdd1')
+ for i in range(17):b(183+i*3,75,2,1,w)
+ e(300,74,4,4,pink,p);b(289,69,10,11,pink,p);b(290,69,8,1,w)
+ for i in range(3):b(292+round(m.sin((n+i*4)*.3)*2),64-i*4,1,2,'#dac0d4')
+ b(165,98,6,18,p);e(168,116,16,2,p);e(168,97,21,5,pink,p)
+ run=n<31 or n>=88
+ if n<31:x=-32+round(n*6.5);jump=max(0,(n-20)/10);face=1
+ elif n<88:x=163;jump=1;face=1
+ else:x=163-round((n-88)*6.5);jump=max(0,1-(n-88)/10);face=-1
+ y=90-round(20*jump+16*m.sin(jump*m.pi))-(round(4*abs(m.sin(n*.56))) if run else round(m.sin(n*.28)))
+ def X(i):return x+i*face
+ def E(i,j,a,h,c,o=p):e(X(i),y+j,a,h,c,o)
+ def L(i,j,k,q,c,t=1):l(X(i),y+j,X(k),y+q,c,t)
+ if run:e(x,116,19,2,'#312442')
+ tail=[(-9-i,14-round((i/18)**2*(17+5*m.sin(n*.21)))) for i in range(20)]
+ for r,c in [(6,p),(5,s),(4,w)]:
+  for i,j in tail:E(i,j,r,r,c,None)
+ E(-3,13,15,13,w)
+ for f in [-1,1]:
+  off=round(8*m.sin(n*.56)*f) if run else 0
+  E(8*f+off,23-(abs(off)//3),6,4,w)
+ for f in [-1,1]:
+  d.polygon([(X(f*18),y-6),(X(f*15),y-24),(X(f*4),y-14)],w,p)
+  d.polygon([(X(f*15),y-9),(X(f*14),y-20),(X(f*8),y-12)],pink)
+ E(0,0,19,15,s);E(0,-1,18,14,w,None)
+ for f in [-1,1]:
+  a=3+9*f
+  if n%37 in [15,16]:L(a-3,2,a+3,2,p,2)
+  else:
+   E(a,1,4,5,p);E(a,3,3,3,'#508bda',None);E(a-1,-1,1,1,w,None);E(a+1,4,1,1,'#a8f5ff',None)
+  E(3+12*f,6,2,1,pink,None)
+  for q in [-1,1]:E(13*f+4*q,-13,4,4,pink)
+  E(13*f,-13,2,2,gold)
+ if crowned:
+  d.polygon([(x-7,y-14),(x-8,y-22),(x-3,y-19),(x,y-25),(x+3,y-19),(x+8,y-22),(x+7,y-14)],gold,p)
+  e(x,y-18,2,2,pink,p)
+ L(1,6,3,8,p);L(3,8,6,6,p)
+ L(-12,13,9,15,'#b88ce0',3);E(4,15,3,3,gold)
+ for f in [0,1]:
+  a=13+f*8
+  if run:E(a-7,15+round(3*m.sin(n*.56+f*3)),4,4,w)
+  else:
+   j=73-y+round(2*m.sin(n*1.55+3*f))
+   L(a-5,15,a+7,j,p,8);L(a-5,15,a+7,j,w,6);E(a+7,j,4,3,w)
+ if 78<=n<=86:
+  a=196;z=49-(n-78)
+  e(a-2,z,3,3,pink);e(a+2,z,3,3,pink);d.polygon([(a-5,z),(a+5,z),(a,z+6)],pink)
+ return im.resize((960,408),Image.Resampling.NEAREST)
+
 def render(count,path):
+ if count>=100:
+  frames=[studio(i,count>=500) for i in range(120)]
+  frames[0].save(path,save_all=True,append_images=frames[1:],duration=70,loop=0,optimize=False)
+  return
  frames=[frame(i,count) for i in range(32)]
  frames[0].save(path,save_all=True,append_images=frames[1:],duration=90,loop=0,optimize=True)
 
@@ -105,4 +213,3 @@ if __name__=='__main__':
  count=data['total_count']
  print(owner,count,'level',stage(count)+1)
  render(count,Path(__file__).with_name('mochi.gif'))
-

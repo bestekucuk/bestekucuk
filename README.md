@@ -1,4 +1,4 @@
-<img width="100%" src="profile/moonlight.png?v=02fd64b" alt="Cherry blossoms and a golden crescent over Tokyo">
+<img width="100%" src="profile/moonlight.gif" alt="Sakura petals drifting beneath twinkling stars and a crescent moon over Tokyo">
 
 <h2 align="center">Hi, I'm Beste Küçük 🌷</h2>
 

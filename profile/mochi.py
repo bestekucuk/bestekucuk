@@ -22,7 +22,9 @@ def frame(n,count):
   x=50+100*k;t=n*m.pi/16+k*.8;h=round(1.4*m.sin(t));y=74+h-(k-2 if k>0 else 0)*3
   d.rounded_rectangle((x-48,26,x+47,149),10,['#ffe4ef','#ffeace','#f8dff8','#e5e6ff','#eadaff'][k])
 
-  e(x,114,26,3,'#dcb6d6',None)
+  jump=round(10*max(0,m.sin((n-4)*m.pi/12))**2) if 4<n<16 else 0
+  if k: y-=jump
+  e(x,114,26-jump//2,3,'#dcb6d6',None)
   for a,b,j in [(-38,43,0),(34,38,1),(-36,95,2),(30,108,3)]:
    star(x+a,b,round(2+1.6*m.sin(t+j*2)),'white')
   if k==0:
@@ -72,10 +74,16 @@ def frame(n,count):
    heart(a,b-4,2);star(a+6,b-10,4+h,'white');star(a-4,b-14,3-h)
   for s in [-1,1]:
    a=x+s*12;b=y+28
+   if s==-1 and k>=1:
+    wave=max(0,m.sin((n-14)*m.pi/17)) if n>=14 else 0
+    a-=round(wave*(10+3*m.sin(t*4)))
+    b-=round(wave*18)
+    line(x,y,[(-10,27),(a-x,b-y)],P,10)
+    line(x,y,[(-10,27),(a-x,b-y)],W,7)
    if s==1 and k==2: a+=5;b-=round(7+6*m.sin(t*2))
    if s==1 and k>=3:a+=4;b-=4
    e(a,b,5,6,W)
-   if s==1 and k==2:e(a,b,2,2,B,None)
+   if (s==1 and k==2) or (s==-1 and wave>.5):e(a,b,2,2,B,None)
  k=stage(count)
  im=im.crop((k*100+2,26,k*100+98,122))
  return im.resize((im.width*3,im.height*3),Image.Resampling.NEAREST)

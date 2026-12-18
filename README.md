@@ -31,3 +31,6 @@
 
 <!-- MEDIUM-STORY-LIST:START -->
 <!-- MEDIUM-STORY-LIST:END -->
+
+<img width="100%" src="profile/moonlight.png" alt="A black cat beneath cherry blossoms and a golden crescent over Tokyo">
+

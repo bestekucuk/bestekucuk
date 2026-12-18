@@ -3,10 +3,10 @@
 <p align="center">Software engineer working on backend systems and applied AI.</p>
 
 <p align="center">
-  <a href="https://bestekucuk.dev/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-E1D5F5?style=flat"></a>
-  <a href="https://www.linkedin.com/in/bestekucuk/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-F7D5E2?style=flat"></a>
-  <a href="https://bestekucuk.medium.com/"><img alt="Medium" src="https://img.shields.io/badge/Medium-FFDFC6?style=flat"></a>
-  <a href="mailto:peribeste48@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-CDEAE1?style=flat"></a>
+  <a href="https://bestekucuk.dev/"><img width="24" height="24" alt="Portfolio" src="profile/portfolio.svg"></a> &nbsp;
+  <a href="https://www.linkedin.com/in/bestekucuk/"><img width="24" height="24" alt="LinkedIn" src="profile/linkedin.svg"></a> &nbsp;
+  <a href="https://bestekucuk.medium.com/"><img width="24" height="24" alt="Medium" src="profile/medium.svg"></a> &nbsp;
+  <a href="mailto:peribeste48@gmail.com"><img width="24" height="24" alt="Email" src="profile/email.svg"></a>
 </p>
 
 <p align="center">
@@ -23,6 +23,11 @@
 - [CommerceFlow](https://github.com/bestekucuk/CommerceFlow) — An online store I'm building with message-driven microservices.
 - [Portfolio AI Agent](https://github.com/bestekucuk/portfolio-ai-agent) — A tool that turns READMEs into drafts for my portfolio.
 - [GreenShedulr](https://github.com/bestekucuk/GreenShedulr) — A study of bus schedules and passenger demand in Istanbul.
+
+<p align="center">
+  <img width="48%" src="profile/stats.svg" alt="GitHub Stats">
+  <img width="48%" src="profile/languages.svg" alt="Most Used Languages">
+</p>
 
 <!-- MEDIUM-STORY-LIST:START -->
 <!-- MEDIUM-STORY-LIST:END -->

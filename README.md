@@ -1,14 +1,19 @@
-# Hi, I'm Beste Küçük
+<h2 align="center">Hi, I'm Beste Küçük 🌷</h2>
 
-I'm a software engineer working on backend systems and applied AI. I've built microservices for healthcare IoT devices with C# and ASP.NET Core.
+<p align="center">Software engineer working on backend systems and applied AI.<br>I've built healthcare IoT services with C# and ASP.NET Core.</p>
 
-### Selected projects
+<p align="center">
+  <a href="https://bestekucuk.dev/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-E1D5F5?style=flat"></a>
+  <a href="https://www.linkedin.com/in/bestekucuk/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-F7D5E2?style=flat"></a>
+  <a href="https://bestekucuk.medium.com/"><img alt="Medium" src="https://img.shields.io/badge/Medium-FFDFC6?style=flat"></a>
+  <a href="mailto:peribeste48@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-CDEAE1?style=flat"></a>
+</p>
 
-- [CommerceFlow](https://github.com/bestekucuk/CommerceFlow) — An online store built around message-driven microservices.
-- [Portfolio AI Agent](https://github.com/bestekucuk/portfolio-ai-agent) — A tool that turns GitHub READMEs into portfolio drafts.
-- [GreenShedulr](https://github.com/bestekucuk/GreenShedulr) — A study of how bus schedules could better match passenger demand in Istanbul.
+### ✧ Selected projects
 
-[Portfolio](https://bestekucuk.dev/) · [LinkedIn](https://www.linkedin.com/in/bestekucuk/) · [Medium](https://bestekucuk.medium.com/) · [Email](mailto:peribeste48@gmail.com)
+- [CommerceFlow](https://github.com/bestekucuk/CommerceFlow) — An online store I'm building with message-driven microservices.
+- [Portfolio AI Agent](https://github.com/bestekucuk/portfolio-ai-agent) — A tool that turns READMEs into drafts for my portfolio.
+- [GreenShedulr](https://github.com/bestekucuk/GreenShedulr) — A study of bus schedules and passenger demand in Istanbul.
 
 <!-- MEDIUM-STORY-LIST:START -->
 <!-- MEDIUM-STORY-LIST:END -->

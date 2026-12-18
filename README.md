@@ -1,3 +1,5 @@
+<img width="100%" src="profile/moonlight.png?v=02fd64b" alt="Cherry blossoms and a golden crescent over Tokyo">
+
 <h2 align="center">Hi, I'm Beste Küçük 🌷</h2>
 
 <p align="center">Software engineer working on backend systems and applied AI.</p>
@@ -10,21 +12,7 @@
 </p>
 
 <p align="center">
-  <img width="24" height="24" alt="C# · ASP.NET Core" src="https://cdn.simpleicons.org/dotnet/B59AD9"> &nbsp;
-  <img width="24" height="24" alt="Python" src="https://cdn.simpleicons.org/python/E3B364"> &nbsp;
-  <img width="24" height="24" alt="PostgreSQL" src="https://cdn.simpleicons.org/postgresql/8FB7E0"> &nbsp;
-  <img width="24" height="24" alt="RabbitMQ" src="https://cdn.simpleicons.org/rabbitmq/F1AB86"> &nbsp;
-  <img width="24" height="24" alt="Docker" src="https://cdn.simpleicons.org/docker/79C5B7"> &nbsp;
-  <img width="24" height="24" alt="Grafana" src="https://cdn.simpleicons.org/grafana/E999B7">
-</p>
-
-<p align="center">
-  <img width="24" height="24" alt="Django" src="https://cdn.simpleicons.org/django/79C5B7"> &nbsp;
-  <img width="24" height="24" alt="JavaScript" src="https://cdn.simpleicons.org/javascript/E3B364"> &nbsp;
-  <img width="24" height="24" alt="HTML5" src="https://cdn.simpleicons.org/html5/F1AB86"> &nbsp;
-  <img width="24" height="24" alt="Flutter" src="https://cdn.simpleicons.org/flutter/8FB7E0"> &nbsp;
-  <img width="24" height="24" alt="Git" src="https://cdn.simpleicons.org/git/E999B7"> &nbsp;
-  <img width="24" height="24" alt="GitHub Actions" src="https://cdn.simpleicons.org/githubactions/B59AD9">
+  <img width="3.5%" alt="C# · ASP.NET Core" src="https://cdn.simpleicons.org/dotnet/B59AD9">&nbsp;<img width="3.5%" alt="Python" src="https://cdn.simpleicons.org/python/E3B364">&nbsp;<img width="3.5%" alt="PostgreSQL" src="https://cdn.simpleicons.org/postgresql/8FB7E0">&nbsp;<img width="3.5%" alt="RabbitMQ" src="https://cdn.simpleicons.org/rabbitmq/F1AB86">&nbsp;<img width="3.5%" alt="Docker" src="https://cdn.simpleicons.org/docker/79C5B7">&nbsp;<img width="3.5%" alt="Grafana" src="https://cdn.simpleicons.org/grafana/E999B7">&nbsp;<img width="3.5%" alt="Django" src="https://cdn.simpleicons.org/django/79C5B7">&nbsp;<img width="3.5%" alt="JavaScript" src="https://cdn.simpleicons.org/javascript/E3B364">&nbsp;<img width="3.5%" alt="HTML5" src="https://cdn.simpleicons.org/html5/F1AB86">&nbsp;<img width="3.5%" alt="Flutter" src="https://cdn.simpleicons.org/flutter/8FB7E0">&nbsp;<img width="3.5%" alt="Git" src="https://cdn.simpleicons.org/git/E999B7">&nbsp;<img width="3.5%" alt="GitHub Actions" src="https://cdn.simpleicons.org/githubactions/B59AD9">
 </p>
 
 ### ✧ Selected projects
@@ -40,6 +28,3 @@
 
 <!-- MEDIUM-STORY-LIST:START -->
 <!-- MEDIUM-STORY-LIST:END -->
-
-<img width="100%" src="profile/moonlight.png" alt="Cherry blossoms and a golden crescent over Tokyo">
-

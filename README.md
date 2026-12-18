@@ -10,12 +10,12 @@
 </p>
 
 <p align="center">
-  <img height="20" alt="C# · ASP.NET Core" src="https://img.shields.io/badge/C%23%20%C2%B7%20ASP.NET%20Core-E1D5F5?style=flat&amp;logo=dotnet&amp;logoColor=584077">
-  <img height="20" alt="Python" src="https://img.shields.io/badge/Python-FFEDC9?style=flat&amp;logo=python&amp;logoColor=765425">
-  <img height="20" alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-D4E7FD?style=flat&amp;logo=postgresql&amp;logoColor=365675">
-  <img height="20" alt="RabbitMQ" src="https://img.shields.io/badge/RabbitMQ-FFDFC6?style=flat&amp;logo=rabbitmq&amp;logoColor=884A2A">
-  <img height="20" alt="Docker" src="https://img.shields.io/badge/Docker-CDEAE1?style=flat&amp;logo=docker&amp;logoColor=245F5A">
-  <img height="20" alt="Grafana" src="https://img.shields.io/badge/Grafana-F7D5E2?style=flat&amp;logo=grafana&amp;logoColor=803F61">
+  <img width="24" height="24" alt="C# · ASP.NET Core" src="https://cdn.simpleicons.org/dotnet/B59AD9"> &nbsp;
+  <img width="24" height="24" alt="Python" src="https://cdn.simpleicons.org/python/E3B364"> &nbsp;
+  <img width="24" height="24" alt="PostgreSQL" src="https://cdn.simpleicons.org/postgresql/8FB7E0"> &nbsp;
+  <img width="24" height="24" alt="RabbitMQ" src="https://cdn.simpleicons.org/rabbitmq/F1AB86"> &nbsp;
+  <img width="24" height="24" alt="Docker" src="https://cdn.simpleicons.org/docker/79C5B7"> &nbsp;
+  <img width="24" height="24" alt="Grafana" src="https://cdn.simpleicons.org/grafana/E999B7">
 </p>
 
 ### ✧ Selected projects

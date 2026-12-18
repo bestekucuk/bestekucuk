@@ -1,14 +1,15 @@
-<img width="100%" src="profile/moonlight.gif" alt="Sakura petals drifting beneath twinkling stars and a crescent moon over Tokyo">
+<img width="100%" src="profile/moonlight.gif?v=waves" alt="Sakura petals drifting beneath twinkling stars and a crescent moon reflected in rippling water in Tokyo">
 
 <h2 align="center">Hi, I'm Beste Küçük 🌷</h2>
 
-<p align="center">Software engineer working on backend systems and applied AI.</p>
+<p align="center">Software engineer working on backend systems and applied AI.<br>I'm planning a <a href="https://www.youtube.com/@Sunnycornn">YouTube</a> series on AI and how AI agents work.</p>
 
 <p align="center">
   <a href="https://bestekucuk.dev/"><img width="24" height="24" alt="Portfolio" src="profile/portfolio.svg"></a> &nbsp;
   <a href="https://www.linkedin.com/in/bestekucuk/"><img width="24" height="24" alt="LinkedIn" src="profile/linkedin.svg"></a> &nbsp;
   <a href="https://bestekucuk.medium.com/"><img width="24" height="24" alt="Medium" src="profile/medium.svg"></a> &nbsp;
-  <a href="mailto:peribeste48@gmail.com"><img width="24" height="24" alt="Email" src="profile/email.svg"></a>
+  <a href="mailto:peribeste48@gmail.com"><img width="24" height="24" alt="Email" src="profile/email.svg"></a> &nbsp;
+  <a href="https://www.youtube.com/@Sunnycornn"><img width="24" height="24" alt="YouTube" src="profile/youtube.svg"></a>
 </p>
 
 <p align="center">

@@ -28,3 +28,5 @@
 
 <!-- MEDIUM-STORY-LIST:START -->
 <!-- MEDIUM-STORY-LIST:END -->
+
+<img width="100%" src="profile/snake.svg" alt="Pastel snake moving across my GitHub contribution calendar">

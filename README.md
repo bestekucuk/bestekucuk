@@ -27,6 +27,10 @@
   <img width="48%" src="profile/languages.svg" alt="Most Used Languages">
 </p>
 
+<p align="center">
+  <img width="156" src="profile/mochi.gif" alt="Mochi, my animated kitten who grows with my public GitHub commits">
+</p>
+
 <!-- YOUTUBE:START -->
 <!-- YOUTUBE:END -->
 

@@ -18,6 +18,15 @@
   <img width="24" height="24" alt="Grafana" src="https://cdn.simpleicons.org/grafana/E999B7">
 </p>
 
+<p align="center">
+  <img width="24" height="24" alt="Django" src="https://cdn.simpleicons.org/django/79C5B7"> &nbsp;
+  <img width="24" height="24" alt="JavaScript" src="https://cdn.simpleicons.org/javascript/E3B364"> &nbsp;
+  <img width="24" height="24" alt="HTML5" src="https://cdn.simpleicons.org/html5/F1AB86"> &nbsp;
+  <img width="24" height="24" alt="Flutter" src="https://cdn.simpleicons.org/flutter/8FB7E0"> &nbsp;
+  <img width="24" height="24" alt="Git" src="https://cdn.simpleicons.org/git/E999B7"> &nbsp;
+  <img width="24" height="24" alt="GitHub Actions" src="https://cdn.simpleicons.org/githubactions/B59AD9">
+</p>
+
 ### ✧ Selected projects
 
 - [CommerceFlow](https://github.com/bestekucuk/CommerceFlow) — An online store I'm building with message-driven microservices.
@@ -32,5 +41,5 @@
 <!-- MEDIUM-STORY-LIST:START -->
 <!-- MEDIUM-STORY-LIST:END -->
 
-<img width="100%" src="profile/moonlight.png" alt="A black cat beneath cherry blossoms and a golden crescent over Tokyo">
+<img width="100%" src="profile/moonlight.png" alt="Cherry blossoms and a golden crescent over Tokyo">
 

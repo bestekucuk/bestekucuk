@@ -13,8 +13,15 @@ jobs:
       - run: python3 .github/cards.py
         env:
           GH_TOKEN: ${{ github.token }}
+      - name: Draw pastel contribution snake
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b
+        with:
+          github_user_name: bestekucuk
+          outputs: |
+            profile/snake.svg?color_snake=#d979a7&color_dots=#f2edf8,#d8eee7,#b9d9ed,#c7b2e8,#ac91d5
       - run: |
-          git add profile/stats.svg profile/languages.svg
+          grep -q '@keyframes' profile/snake.svg
+          git add profile/stats.svg profile/languages.svg profile/snake.svg
           git diff --cached --quiet && exit 0
           git -c user.name=github-actions[bot] -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m "Refresh profile cards"
           git push

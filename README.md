@@ -27,10 +27,6 @@
   <img width="48%" src="profile/languages.svg" alt="Most Used Languages">
 </p>
 
-<p align="center">
-  <img width="320" src="profile/mochi.gif" alt="Mochi runs to her desk and writes code">
-</p>
-
 <!-- YOUTUBE:START -->
 <!-- YOUTUBE:END -->
 

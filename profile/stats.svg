@@ -1,10 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="196" viewBox="0 0 360 196">
-<rect width="360" height="196" rx="18" fill="#faf6fc"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="236" viewBox="0 0 380 236">
+<rect width="380" height="236" rx="18" fill="#faf6fc"/>
 <g font-family="Segoe UI,Arial,sans-serif" fill="#504260">
-<text x="22" y="34" font-size="18" font-weight="bold">GitHub Stats</text>
-<circle cx="27" cy="58" r="5" fill="#b59ad9"/><text x="43" y="63" font-size="15">Public repos (excl. forks)</text><text x="336" y="63" text-anchor="end" font-size="15" font-weight="bold">26</text>
-<circle cx="27" cy="85" r="5" fill="#e999b7"/><text x="43" y="90" font-size="15">Stars received</text><text x="336" y="90" text-anchor="end" font-size="15" font-weight="bold">2</text>
-<circle cx="27" cy="112" r="5" fill="#79c5b7"/><text x="43" y="117" font-size="15">Forks received</text><text x="336" y="117" text-anchor="end" font-size="15" font-weight="bold">0</text>
-<circle cx="27" cy="139" r="5" fill="#8fb7e0"/><text x="43" y="144" font-size="15">Languages</text><text x="336" y="144" text-anchor="end" font-size="15" font-weight="bold">23</text>
-<circle cx="27" cy="166" r="5" fill="#efae82"/><text x="43" y="171" font-size="15">Code size</text><text x="336" y="171" text-anchor="end" font-size="15" font-weight="bold">52.1 MB</text>
+<text x="20" y="32" font-size="19" font-weight="bold">GitHub Stats</text>
+<text x="360" y="31" font-size="13" text-anchor="end" font-weight="400">52.1 MB</text>
+<text x="56" y="65" font-size="21" text-anchor="middle" font-weight="700">26</text>
+<text x="56" y="83" font-size="13" text-anchor="middle" font-weight="400">Repos</text>
+<text x="143" y="65" font-size="21" text-anchor="middle" font-weight="700">2</text>
+<text x="143" y="83" font-size="13" text-anchor="middle" font-weight="400">Stars</text>
+<text x="230" y="65" font-size="21" text-anchor="middle" font-weight="700">0</text>
+<text x="230" y="83" font-size="13" text-anchor="middle" font-weight="400">Forks</text>
+<text x="317" y="65" font-size="21" text-anchor="middle" font-weight="700">23</text>
+<text x="317" y="83" font-size="13" text-anchor="middle" font-weight="400">Languages</text>
+<rect x="20.00" y="95.00" width="340.00" height="1.00" rx="0.50" fill="#ddd3e8"/>
+<text x="20" y="116" font-size="14" text-anchor="start" font-weight="400">Public repos created by year · excl. forks</text>
+<rect x="32.00" y="189.90" width="28.00" height="6.10" rx="3.05" fill="#b59ad9"/>
+<text x="46" y="183.9" font-size="13" text-anchor="middle" font-weight="600">1</text>
+<text x="46" y="216" font-size="12" text-anchor="middle" font-weight="400">2020</text>
+<rect x="80.00" y="171.60" width="28.00" height="24.40" rx="4.00" fill="#e999b7"/>
+<text x="94" y="165.6" font-size="13" text-anchor="middle" font-weight="600">4</text>
+<text x="94" y="216" font-size="12" text-anchor="middle" font-weight="400">2021</text>
+<rect x="128.00" y="171.60" width="28.00" height="24.40" rx="4.00" fill="#79c5b7"/>
+<text x="142" y="165.6" font-size="13" text-anchor="middle" font-weight="600">4</text>
+<text x="142" y="216" font-size="12" text-anchor="middle" font-weight="400">2022</text>
+<rect x="176.00" y="135.00" width="28.00" height="61.00" rx="4.00" fill="#8fb7e0"/>
+<text x="190" y="129.0" font-size="13" text-anchor="middle" font-weight="600">10</text>
+<text x="190" y="216" font-size="12" text-anchor="middle" font-weight="400">2023</text>
+<rect x="224.00" y="165.50" width="28.00" height="30.50" rx="4.00" fill="#efae82"/>
+<text x="238" y="159.5" font-size="13" text-anchor="middle" font-weight="600">5</text>
+<text x="238" y="216" font-size="12" text-anchor="middle" font-weight="400">2024</text>
+<text x="286" y="190.0" font-size="13" text-anchor="middle" font-weight="600">0</text>
+<text x="286" y="216" font-size="12" text-anchor="middle" font-weight="400">2025</text>
+<rect x="320.00" y="183.80" width="28.00" height="12.20" rx="4.00" fill="#e999b7"/>
+<text x="334" y="177.8" font-size="13" text-anchor="middle" font-weight="600">2</text>
+<text x="334" y="216" font-size="12" text-anchor="middle" font-weight="400">2026</text>
 </g></svg>

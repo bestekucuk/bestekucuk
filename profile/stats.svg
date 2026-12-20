@@ -2,8 +2,8 @@
 <rect width="380" height="236" rx="18" fill="#faf6fc"/>
 <g font-family="Segoe UI,Arial,sans-serif" fill="#504260">
 <text x="20" y="32" font-size="19" font-weight="bold">GitHub Stats</text>
-<text x="360" y="31" font-size="13" text-anchor="end" font-weight="400">52.8 MB</text>
-<text x="56" y="65" font-size="21" text-anchor="middle" font-weight="700">27</text>
+<text x="360" y="31" font-size="13" text-anchor="end" font-weight="400">55.4 MB</text>
+<text x="56" y="65" font-size="21" text-anchor="middle" font-weight="700">28</text>
 <text x="56" y="83" font-size="13" text-anchor="middle" font-weight="400">Repos</text>
 <text x="143" y="65" font-size="21" text-anchor="middle" font-weight="700">2</text>
 <text x="143" y="83" font-size="13" text-anchor="middle" font-weight="400">Stars</text>
@@ -30,7 +30,7 @@
 <text x="238" y="216" font-size="12" text-anchor="middle" font-weight="400">2024</text>
 <text x="286" y="190.0" font-size="13" text-anchor="middle" font-weight="600">0</text>
 <text x="286" y="216" font-size="12" text-anchor="middle" font-weight="400">2025</text>
-<rect x="320.00" y="177.70" width="28.00" height="18.30" rx="4.00" fill="#e999b7"/>
-<text x="334" y="171.7" font-size="13" text-anchor="middle" font-weight="600">3</text>
+<rect x="320.00" y="171.60" width="28.00" height="24.40" rx="4.00" fill="#e999b7"/>
+<text x="334" y="165.6" font-size="13" text-anchor="middle" font-weight="600">4</text>
 <text x="334" y="216" font-size="12" text-anchor="middle" font-weight="400">2026</text>
 </g></svg>

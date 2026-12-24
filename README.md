@@ -28,6 +28,11 @@
 </p>
 
 <!-- YOUTUBE:START -->
+### ✧ Latest YouTube videos
+
+<table><tr>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=qKB7sjMP6Kg"><img width="280" src="https://i.ytimg.com/vi/qKB7sjMP6Kg/mqdefault.jpg" alt=""><br>I Built an E-Commerce Platform with 10 AI Agent Roles. Here&#x27;s What I Learned.</a></td>
+</tr></table>
 <!-- YOUTUBE:END -->
 
 <!-- MEDIUM-STORY-LIST:START -->
